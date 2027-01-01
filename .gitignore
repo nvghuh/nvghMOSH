@@ -1,0 +1,16 @@
+# Publish the standalone editor only. Keep local footage and experiments private.
+/*
+!/.gitignore
+!/README.md
+!/studio/
+!/docs/
+**/__pycache__/
+*.pyc
+*.mp4
+*.MOV
+*.mov
+*.nmosh
+*.exe
+*.log
+*.zip
+/studio/tests/smoke.py
